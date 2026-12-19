@@ -73,8 +73,8 @@ export default function HomePage() {
           <div className="relative aspect-[4/5] w-full overflow-hidden rounded-3xl">
             {/* TODO_CONTENT: AI-generated stand-in photo. Replace with a real campaign image or video. */}
             <Image
-              src="/drizzl/images/home-hero.jpg"
-              alt="Woman in a yellow hoodie with the hood up, holding a mug beside a rain-streaked window at home"
+              src="/drizzl/images/home-hero-mockneck-v2.jpg"
+              alt="Woman in an oversized yellow mock neck fleece, holding a mug beside a rain-streaked window at home"
               fill
               priority
               sizes="(min-width: 768px) 40vw, 100vw"
@@ -105,8 +105,8 @@ export default function HomePage() {
         <div className="relative aspect-[4/5] overflow-hidden rounded-3xl md:order-2">
           {/* TODO_CONTENT: AI-generated stand-in photo. */}
           <Image
-            src="/drizzl/images/forecast-set.jpg"
-            alt="Woman in a moss green hoodie and sweatpants on a window seat, holding a mug and watching the rain"
+            src="/drizzl/images/home-quarterzip-windowseat.jpg"
+            alt="Woman in a moss green quarter-zip fleece and sweatpants on a window seat, holding a mug and watching the rain"
             fill
             sizes="(min-width: 768px) 45vw, 100vw"
             className="object-cover"

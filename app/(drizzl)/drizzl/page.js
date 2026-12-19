@@ -73,8 +73,8 @@ export default function HomePage() {
           <div className="relative aspect-[4/5] w-full overflow-hidden rounded-3xl">
             {/* TODO_CONTENT: AI-generated stand-in photo. Replace with a real campaign image or video. */}
             <Image
-              src="/drizzl/images/thunder-hoodie.jpg"
-              alt="Man in an oversized navy hoodie with the hood up, smiling on a rainy street"
+              src="/drizzl/images/home-hero.jpg"
+              alt="Woman in a yellow hoodie with the hood up, holding a mug beside a rain-streaked window at home"
               fill
               priority
               sizes="(min-width: 768px) 40vw, 100vw"

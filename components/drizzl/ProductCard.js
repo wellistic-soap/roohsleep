@@ -19,7 +19,7 @@ export default function ProductCard({ product, priority = false }) {
       <div className="relative aspect-[4/5] overflow-hidden rounded-xl bg-fog-200">
         {/* TODO_CONTENT: AI-generated stand-in photo. Replace with real product photography. */}
         <Image
-          src={`/drizzl/images/${product.slug}.jpg`}
+          src={`/drizzl/images/${product.image ?? product.slug}.jpg`}
           alt={product.alt}
           fill
           priority={priority}

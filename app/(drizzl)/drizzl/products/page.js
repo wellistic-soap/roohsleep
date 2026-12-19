@@ -14,8 +14,8 @@ export default function ProductsPage() {
       <section className="relative overflow-hidden bg-asphalt text-paper">
         {/* TODO_CONTENT: AI-generated stand-in photo. Replace with a real campaign image. */}
         <Image
-          src="/drizzl/images/hero.jpg"
-          alt="A couple in yellow and blue hoodies laughing on a porch in the rain"
+          src="/drizzl/images/collection-banner.jpg"
+          alt="A couple in yellow and blue hoodies laughing on a sofa under a blanket, rain on the window behind them"
           fill
           priority
           sizes="100vw"

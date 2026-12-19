@@ -17,8 +17,9 @@ Files are in `public/drizzl/images/`, one per product (named by product slug) pl
 
 Replace with a real shoot:
 
-- Campaign banner: couple or group outdoors on a grey, wet day. Wide crop with room for text on the left.
-- Home hero: one model on a rainy street, portrait 4:5.
+- **Direction: rain is a mood, not a use case.** The hoodies are not waterproof, so nobody is shown wearing one out in the rain. Rain stays outside the window; the photos show bundling up indoors.
+- Campaign banner: couple or group at home on a rainy day (sofa, blanket, rain on the window). Wide crop with room for text on the left.
+- Home hero: one model indoors by a rain-streaked window, portrait 4:5.
 - Product shots: every piece in every colour, on model, plain fog-grey background, 4:5 crop. Mix of women and men, with height and size worn in the caption.
 - Lifestyle: at home by a window in the rain (used beside the brand statement).
 - Detail shots: fabric face, brushed interior, rib cuff, seam, zipper.

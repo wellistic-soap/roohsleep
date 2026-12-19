@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Wordmark from "./Wordmark";
-import { NAV } from "@/lib/brand";
+import { NAV } from "@/lib/drizzl/brand";
 
 export default function Header() {
   return (
@@ -9,7 +9,7 @@ export default function Header() {
         Free shipping on orders over $75. Free returns for 30 days.
       </p>
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-3 sm:px-8">
-        <Link href="/" aria-label="Drizzl home" className="text-2xl sm:text-3xl">
+        <Link href="/drizzl" aria-label="Drizzl home" className="text-2xl sm:text-3xl">
           <Wordmark />
         </Link>
         <nav aria-label="Main">

@@ -1,4 +1,4 @@
-import { BRAND } from "@/lib/brand";
+import { BRAND } from "@/lib/drizzl/brand";
 
 // Placeholder wordmark: the name set in the display face with a raindrop.
 // TODO_CONTENT: replace with a drawn logo once the identity is final.

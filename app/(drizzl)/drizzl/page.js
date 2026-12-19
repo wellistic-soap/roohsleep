@@ -1,8 +1,8 @@
 import Link from "next/link";
 import Image from "next/image";
-import ProductCard from "@/components/ProductCard";
-import EmailCapture from "@/components/EmailCapture";
-import { FEATURED, PRODUCTS, REVIEWS, REVIEW_AVERAGE, REVIEW_TOTAL } from "@/lib/products";
+import ProductCard from "@/components/drizzl/ProductCard";
+import EmailCapture from "@/components/drizzl/EmailCapture";
+import { FEATURED, PRODUCTS, REVIEWS, REVIEW_AVERAGE, REVIEW_TOTAL } from "@/lib/drizzl/products";
 
 const TICKER = [
   "12 oz heavyweight fleece",
@@ -60,7 +60,7 @@ export default function HomePage() {
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-4">
               <Link
-                href="/products"
+                href="/drizzl/products"
                 className="rounded-full bg-slicker px-7 py-3.5 text-sm font-semibold text-ink transition-colors hover:bg-paper"
               >
                 Shop hoodies
@@ -73,7 +73,7 @@ export default function HomePage() {
           <div className="relative aspect-[4/5] w-full overflow-hidden rounded-3xl">
             {/* TODO_CONTENT: AI-generated stand-in photo. Replace with a real campaign image or video. */}
             <Image
-              src="/images/thunder-hoodie.jpg"
+              src="/drizzl/images/thunder-hoodie.jpg"
               alt="Man in an oversized navy hoodie with the hood up, smiling on a rainy street"
               fill
               priority
@@ -105,7 +105,7 @@ export default function HomePage() {
         <div className="relative aspect-[4/5] overflow-hidden rounded-3xl md:order-2">
           {/* TODO_CONTENT: AI-generated stand-in photo. */}
           <Image
-            src="/images/forecast-set.jpg"
+            src="/drizzl/images/forecast-set.jpg"
             alt="Woman in a moss green hoodie and sweatpants on a window seat, holding a mug and watching the rain"
             fill
             sizes="(min-width: 768px) 45vw, 100vw"
@@ -124,7 +124,7 @@ export default function HomePage() {
           <h2 className="font-display text-3xl font-extrabold tracking-tight sm:text-4xl">
             Best sellers
           </h2>
-          <Link href="/products" className="shrink-0 text-sm font-semibold underline decoration-slicker-deep decoration-2 underline-offset-4">
+          <Link href="/drizzl/products" className="shrink-0 text-sm font-semibold underline decoration-slicker-deep decoration-2 underline-offset-4">
             See all {PRODUCTS.length}
           </Link>
         </div>

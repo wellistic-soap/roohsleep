@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { COLORS, formatPrice } from "@/lib/products";
+import { COLORS, formatPrice } from "@/lib/drizzl/products";
 
 export default function BuyBox({ product, detail }) {
   const [colorId, setColorId] = useState(product.colors[0]);

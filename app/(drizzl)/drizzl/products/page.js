@@ -1,6 +1,6 @@
 import Image from "next/image";
-import ProductGrid from "@/components/ProductGrid";
-import { COLORS, PRODUCTS, SIZE_RANGE } from "@/lib/products";
+import ProductGrid from "@/components/drizzl/ProductGrid";
+import { COLORS, PRODUCTS, SIZE_RANGE } from "@/lib/drizzl/products";
 
 export const metadata = {
   title: "Hoodies and sweats",
@@ -14,7 +14,7 @@ export default function ProductsPage() {
       <section className="relative overflow-hidden bg-asphalt text-paper">
         {/* TODO_CONTENT: AI-generated stand-in photo. Replace with a real campaign image. */}
         <Image
-          src="/images/hero.jpg"
+          src="/drizzl/images/hero.jpg"
           alt="A couple in yellow and blue hoodies laughing on a porch in the rain"
           fill
           priority

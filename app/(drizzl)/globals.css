@@ -1,4 +1,8 @@
-@import "tailwindcss";
+/* Drizzl mockup styles. Scans only Drizzl files so Rooh classes stay out. */
+@import "tailwindcss" source(none);
+@source "./";
+@source "../../components/drizzl";
+@source "../../lib/drizzl";
 
 @theme {
   /* Wet-weather palette: asphalt, storm blue, fog, and one raincoat yellow. */

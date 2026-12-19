@@ -1,12 +1,11 @@
 import { Bricolage_Grotesque, Instrument_Sans } from "next/font/google";
 import "./globals.css";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
-import { BRAND } from "@/lib/brand";
+import Header from "@/components/drizzl/Header";
+import Footer from "@/components/drizzl/Footer";
+import { BRAND } from "@/lib/drizzl/brand";
 
 const display = Bricolage_Grotesque({
   subsets: ["latin"],
-  weight: ["600", "800"],
   variable: "--font-bricolage",
   display: "swap",
 });

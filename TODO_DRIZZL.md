@@ -5,15 +5,15 @@ Everything on this site is mockup content. This file lists what must be replaced
 ## Brand and legal
 
 - **Name clearance.** "Drizzl" has only had a quick web search. Run a USPTO search for clothing (Class 25) and check domain and social handles.
-- **Logo.** The wordmark is the display typeface plus a drawn raindrop (`components/Wordmark.js`). Replace with a real logo and add a favicon.
-- **Contact details.** Email, Instagram and TikTok in `lib/brand.js` are dummies.
+- **Logo.** The wordmark is the display typeface plus a drawn raindrop (`components/drizzl/Wordmark.js`). Replace with a real logo and add a favicon.
+- **Contact details.** Email, Instagram and TikTok in `lib/drizzl/brand.js` are dummies.
 - **Legal pages.** No privacy policy, terms, shipping or returns pages exist yet.
 
 ## Photography
 
 **Every photo on the site is AI-generated** (made with ChatGPT image generation). The people are not real, the garments are not our product, and nothing was photographed. They are stand-ins to judge layout and mood only. Do not launch, advertise or post with them: showing generated garments as the product would misrepresent what the customer receives.
 
-Files are in `public/images/`, one per product (named by product slug) plus `hero.jpg`. Each product photo shows only the first colour in that product's swatch list; the other colours have no image.
+Files are in `public/drizzl/images/`, one per product (named by product slug) plus `hero.jpg`. Each product photo shows only the first colour in that product's swatch list; the other colours have no image.
 
 Replace with a real shoot:
 
@@ -23,7 +23,7 @@ Replace with a real shoot:
 - Lifestyle: at home by a window in the rain (used beside the brand statement).
 - Detail shots: fabric face, brushed interior, rib cuff, seam, zipper.
 
-## Product data (`lib/products.js`)
+## Product data (`lib/drizzl/products.js`)
 
 - **Prices** are placeholders set in the same range as the main competitor. Set real prices from landed cost.
 - **Fabric weights and blends** come from the factory's published stock styles. Confirm each against our own approved samples.
@@ -37,14 +37,14 @@ Replace with a real shoot:
 ## Copy
 
 - The "One price" section is a promise about how we will run pricing. Only keep it if that is the real plan.
-- **The product page is all invented** (`lib/detail.js`): model names and heights in the photo captions, the star breakdown, the "98% would recommend" figure, the review summary, the six reviews and their "Verified buyer" labels, and the sold-out XS size.
+- **The product page is all invented** (`lib/drizzl/detail.js`): model names and heights in the photo captions, the star breakdown, the "98% would recommend" figure, the review summary, the six reviews and their "Verified buyer" labels, and the sold-out XS size.
 - The announcement bar's shipping and returns offer ($75 free shipping, 30-day returns) is made up. Set real policy.
 - The email section promises a couple of emails a month. Wire up the form first.
-- **Reviews and ratings are invented.** The three homepage reviews, the reviewer names, the star rating and review count on every product card, and the overall average are all made up for the mockup (`lib/products.js`). Remove or replace every one with genuine customer data before the site goes public; publishing invented reviews is illegal under the FTC's fake-reviews rule.
+- **Reviews and ratings are invented.** The three homepage reviews, the reviewer names, the star rating and review count on every product card, and the overall average are all made up for the mockup (`lib/drizzl/products.js`). Remove or replace every one with genuine customer data before the site goes public; publishing invented reviews is illegal under the FTC's fake-reviews rule.
 
 ## Not built
 
 - Cart, checkout, accounts. The "+ Add" button on each card is a stub.
 - Email capture stores nothing.
-- Product detail pages for 23 of the 24 products. The template (`app/products/[slug]/page.js`) builds a page for any product that has an entry in `lib/detail.js`; only the Downpour Hoodie has one.
+- Product detail pages for 23 of the 24 products. The template (`app/(drizzl)/drizzl/products/[slug]/page.js`) builds a page for any product that has an entry in `lib/drizzl/detail.js`; only the Downpour Hoodie has one.
 - A size guide. The link on the product page jumps to the Fit notes.

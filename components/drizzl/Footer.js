@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Wordmark from "./Wordmark";
-import { BRAND } from "@/lib/brand";
+import { BRAND } from "@/lib/drizzl/brand";
 
 export default function Footer() {
   return (
@@ -13,9 +13,9 @@ export default function Footer() {
         <div>
           <h2 className="text-xs font-semibold uppercase tracking-widest text-storm-300">Shop</h2>
           <ul className="mt-4 space-y-2 text-sm">
-            <li><Link className="hover:text-slicker" href="/products">Shop all</Link></li>
-            <li><Link className="hover:text-slicker" href="/#why">Why heavy</Link></li>
-            <li><Link className="hover:text-slicker" href="/#list">Join the list</Link></li>
+            <li><Link className="hover:text-slicker" href="/drizzl/products">Shop all</Link></li>
+            <li><Link className="hover:text-slicker" href="/drizzl#why">Why heavy</Link></li>
+            <li><Link className="hover:text-slicker" href="/drizzl#list">Join the list</Link></li>
           </ul>
         </div>
         <div>

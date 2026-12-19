@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { useState } from "react";
 import ProductCard from "./ProductCard";
-import { CATEGORIES, PRODUCTS, SORTS } from "@/lib/products";
+import { CATEGORIES, PRODUCTS, SORTS } from "@/lib/drizzl/products";
 
 const SORTERS = {
   featured: () => 0,
@@ -37,7 +37,7 @@ export default function ProductGrid() {
             }`}
           >
             <Image
-              src={`/images/${c.image}.jpg`}
+              src={`/drizzl/images/${c.image}.jpg`}
               alt=""
               fill
               sizes="(min-width: 640px) 16vw, 144px"

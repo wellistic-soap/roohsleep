@@ -1,10 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import BuyBox from "@/components/BuyBox";
-import ProductCard from "@/components/ProductCard";
-import { PRODUCTS } from "@/lib/products";
-import { DETAILS, DETAIL_SLUGS } from "@/lib/detail";
+import BuyBox from "@/components/drizzl/BuyBox";
+import ProductCard from "@/components/drizzl/ProductCard";
+import { PRODUCTS } from "@/lib/drizzl/products";
+import { DETAILS, DETAIL_SLUGS } from "@/lib/drizzl/detail";
 
 // One template for every product. A product gets a page once it has an entry
 // in lib/detail.js; for the mockup only the Downpour Hoodie does.
@@ -50,7 +50,7 @@ export default async function ProductPage({ params }) {
             >
               {/* TODO_CONTENT: AI-generated stand-in photo. */}
               <Image
-                src={`/images/${g.file}.jpg`}
+                src={`/drizzl/images/${g.file}.jpg`}
                 alt={g.alt}
                 fill
                 priority={i < 2}
@@ -68,8 +68,8 @@ export default async function ProductPage({ params }) {
         <div className="mt-6 lg:mt-0">
           <div className="lg:sticky lg:top-28">
             <nav aria-label="Breadcrumb" className="text-xs text-storm-500">
-              <Link href="/" className="hover:text-ink">Home</Link> /{" "}
-              <Link href="/products" className="hover:text-ink">Hoodies</Link> / {product.name}
+              <Link href="/drizzl" className="hover:text-ink">Home</Link> /{" "}
+              <Link href="/drizzl/products" className="hover:text-ink">Hoodies</Link> / {product.name}
             </nav>
             <a href="#reviews" className="mt-3 inline-flex items-center gap-2 text-sm">
               <Stars />
@@ -118,7 +118,7 @@ export default async function ProductPage({ params }) {
           <h2 className="font-display text-2xl font-extrabold tracking-tight sm:text-3xl">
             Pairs well with
           </h2>
-          <Link href="/products" className="text-sm font-semibold underline decoration-slicker-deep decoration-2 underline-offset-4">
+          <Link href="/drizzl/products" className="text-sm font-semibold underline decoration-slicker-deep decoration-2 underline-offset-4">
             View all
           </Link>
         </div>

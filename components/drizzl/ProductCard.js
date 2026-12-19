@@ -3,8 +3,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import { COLORS, formatPrice } from "@/lib/products";
-import { DETAIL_SLUGS } from "@/lib/detail";
+import { COLORS, formatPrice } from "@/lib/drizzl/products";
+import { DETAIL_SLUGS } from "@/lib/drizzl/detail";
 
 const MAX_SWATCHES = 5;
 
@@ -19,7 +19,7 @@ export default function ProductCard({ product, priority = false }) {
       <div className="relative aspect-[4/5] overflow-hidden rounded-xl bg-fog-200">
         {/* TODO_CONTENT: AI-generated stand-in photo. Replace with real product photography. */}
         <Image
-          src={`/images/${product.slug}.jpg`}
+          src={`/drizzl/images/${product.slug}.jpg`}
           alt={product.alt}
           fill
           priority={priority}
@@ -45,7 +45,7 @@ export default function ProductCard({ product, priority = false }) {
       <h3 className="mt-3 font-display text-[15px] font-semibold leading-snug sm:text-base">
         {DETAIL_SLUGS.includes(product.slug) ? (
           // Stretched link: the whole card opens the product page.
-          <Link href={`/products/${product.slug}`} className="after:absolute after:inset-0 hover:underline">
+          <Link href={`/drizzl/products/${product.slug}`} className="after:absolute after:inset-0 hover:underline">
             {product.name}
           </Link>
         ) : (
